@@ -1,7 +1,7 @@
 {
   "name": "visualops",
   "version": "1.0.0",
-  "description": "4-agent B2B onboarding intelligence powered by Gemma 4 on Cerebras",
+  "description": "5-agent B2B onboarding intelligence powered by Gemma 4 on Cerebras",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

@@ -2,6 +2,8 @@
 
 **Gemma 4 31B on Cerebras WSE-3 · ~1,850 tok/s · Built for the Cerebras × Google DeepMind Gemma 4 Hackathon**
 
+> **Status:** hackathon project, built in 24 hours. It runs in the browser and calls the Cerebras API directly with a key you enter in the UI (nothing is stored on a server), so it is a demo, not a production service. To try it without your own documents, open `samples.html` for the four sample documents.
+
 ---
 
 ## What is VisualOps?
